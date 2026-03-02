@@ -1,0 +1,44 @@
+    1  pwd
+    2  ls -l
+    3  cd Sites
+    4  ls -l
+    5  clear
+    6  pwd
+    7  ~(tilde)
+    8  ~tidle
+    9  tidle
+   10  ~
+   11  ~tilde
+   12  ~(tilde)
+   13  ~
+   14  mkdir ~/iste140_unix_ex01
+   15  chmod 755 ~/iste140_unix_ex01
+   16  pwd
+   17  ls
+   18  cd iste140_unix_ex01/
+   19  ls
+   20  ls -l
+   21  mkdir ~/iste140_unix_ex01/docs
+   22  chmod 755 ~/iste140_unix_ex01/docs
+   23  touch ~/iste140_unix_ex01/ex01_ase8274.txt
+   24  chmod 644 ~/iste140_unix_ex01/ex01_ase8274.txt 
+   25  pwd
+   26  echo "Name: Amir El"
+   27  echo "Rit Username: ase8274"
+   28  echo "Name: Amir El" >> ex01_rit_username.txt 
+   29  echo "Rit Username: ase8274" >> ex01_rit_username.txt 
+   30  echo "Host: $(hostname)" >> ex01_rit_username.txt 
+   31  echo "When: $(date)" >> ex01_rit_username.txt 
+   32  echo "Path: $(pwd)/iste140_unix_ex01" >> ex01_rit_username.txt
+   33  cat ex01_rit_username.txt 
+   34  cp ~/iste140_unix_ex01/ex01_rit_username.txt ~/iste140_unix_ex01/docs/
+   35  ls -l ~/iste140_unix_ex01
+   36  ls -l ~iste140_unix_ex01/docs
+   37  cd ..
+   38  echo "Hello ISTE-140" > ~iste140_unix_ex01
+   39  echo "Hello ISTE-140" > iste140_unix_ex01/hello.txt
+   40  chmod 644 iste140_unix_ex01/hello.txt
+   41  cat iste140_unix_ex01/hello.txt
+   42  ln -s /iste140_unix_ex01 ~/ex01_link
+   43  history | tail -n 50> ~/iste140_unix_ex01/history_capture.txt
+   44  history | tail -n 50 > ~/iste140_unix_ex01/history_capture.txt

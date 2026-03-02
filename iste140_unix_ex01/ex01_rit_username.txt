@@ -1,0 +1,5 @@
+Name: Amir El
+Rit Username: ase8274
+Host: ist-solace
+When: Thu Aug 28 14:43:23 EDT 2025
+Path: /home/MAIN/ase8274/iste140_unix_ex01/iste140_unix_ex01

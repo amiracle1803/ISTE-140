@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 1em;
+    text-align: center;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 1em;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.slideshow {
+    display: flex;
+    overflow: hidden;
+    justify-content: center;
+}
+
+.slideshow img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+}
+
+.wells {
+    display: flex;
+    justify-content: space-around;
+    padding: 2em;
+}
+
+.well {
+    width: 40%;
+    text-align: center;
+    border: 1px solid #ccc;
+    padding: 1em;
+    border-radius: 8px;
+}
+
+.well img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}

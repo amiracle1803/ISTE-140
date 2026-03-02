@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact the Roasting Collective</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Contact the Roasting Collective</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="roasting-basics.html">Roasting Basics</a></li>
+                <li><a href="sustainability.html">Sustainability in Coffee</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <p>We value your feedback and are always eager to hear from our visitors. Whether you have questions about our
+            coffee, suggestions for improvement, or simply want to share your thoughts, please use the form below to get
+            in touch. Your input is important to us, as it helps us understand your needs and continuously improve our
+            products and services. We appreciate your interest and look forward to connecting with you..</p>
+        <form action="#" method="post">
+            <p>Why are you contacting us?</p>
+            <input type="radio" id="roasting" name="reason" value="roasting">
+            <label for="roasting">I want to learn about roasting</label><br>
+            <input type="radio" id="sustainability" name="reason" value="sustainability">
+            <label for="sustainability">I’m interested in sustainability practices</label><br>
+            <input type="radio" id="visit" name="reason" value="visit">
+            <label for="visit">I want to visit the collective</label><br>
+
+            <p>Check all that apply:</p>
+            <input type="checkbox" id="roasting_levels" name="topics" value="roasting_levels">
+            <label for="roasting_levels">Roasting levels</label><br>
+            <input type="checkbox" id="bean_sourcing" name="topics" value="bean_sourcing">
+            <label for="bean_sourcing">Bean sourcing</label><br>
+            <input type="checkbox" id="sustainability_initiatives" name="topics" value="sustainability_initiatives">
+            <label for="sustainability_initiatives">Sustainability initiatives</label><br>
+
+            <p><label for="name">Name:</label><br>
+                <input type="text" id="name" name="name">
+            </p>
+            <p><label for="email">Email:</label><br>
+                <input type="email" id="email" name="email">
+            </p>
+            <p><label for="message">Message:</label><br>
+                <textarea id="message" name="message"></textarea>
+            </p>
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+</body>
+
+</html>

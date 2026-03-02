@@ -1,0 +1,15 @@
+body {
+  background-color: #CBF7ED; /* frozen water background for entire page */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #1E000E; /* coffee bean headings for contrast */
+}
+
+p {
+  font-family: "Arial", Helvetica, sans-serif; /* Modern readable font */
+}
+
+a:hover {
+  color: #D5A021; /* goldenrod when hovering over links */
+}

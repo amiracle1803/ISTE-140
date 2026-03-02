@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sherlock Holmes</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<div class="top-row">
+<header>
+    <h1>Sherlock Holmes</h1>
+    <div>The Legendary Consulting Detective</div>
+    <ul>
+        <li>Master of Deduction and Logic</li>
+        <li>Expert in Forensic Science</li>
+        <li>Dedicated to Justice and Truth</li>
+        <li>Iconic Literary Figure</li>
+    </ul>
+</header>
+
+<aside>
+    <h2>Introduction to Myself</h2>
+    <p>
+        I am Sherlock Holmes, a consulting detective, and I have been described as the world’s foremost expert in the art of deduction. My talents lie in observation and logical reasoning, which allow me to solve the most perplexing mysteries that confound regular law enforcement. Created by Sir Arthur Conan Doyle, my stories are narrated mostly by my faithful companion Dr. John Watson, who chronicles our adventures together in Victorian London. Many know me by my deerstalker hat, pipe, and magnifying glass, symbols of the intense scrutiny I apply to every detail when unraveling a case. I pride myself on treating detection as an exact science, favoring cold, analytical thought over sentimentality or guesswork.
+    </p>
+</aside>
+</div>
+
+<article>
+    <div class="three-sections">
+    <h2>The Life and Legacy I Have Built</h2>
+
+    <section>
+        <h3>Origins and Character Traits</h3>
+        <img src="images/sherlock_holmes_portrait.jpg" alt="Illustration of Sherlock Holmes with pipe and magnifying glass">
+        <p>
+            My debut to the literary world was in the novel <em>A Study in Scarlet</em>, where the foundations of my character were laid bare. I possess an extraordinary intellect powered by rigorous application of reason rather than emotion. My mind operates like a finely tuned machine — every piece of information stored and categorized for rapid retrieval. I approach mysteries not by jumping to conclusions but by painstakingly piecing together clues to form a coherent narrative. Although sometimes perceived as aloof or detached, I am motivated by an unwavering commitment to justice, seeking not only to solve crimes but to protect the innocent and expose the guilty. My habits may appear eccentric — long hours of study interspersed with moments of intense focus — but they serve the singular purpose of enhancing my deductive powers.
+        </p>
+    </section>
+
+    <section>
+        <h3>Memorable Cases and Methodology</h3>
+        <img src="images/baker_street_221b.jpg" alt="221B Baker Street, Holmes' famous address">
+        <p>
+            Over the course of countless investigations, I have unraveled some of the most baffling criminal cases, including the infamous <em>Hound of the Baskervilles</em> and the enigma of the <em>Sign of Four</em>. My technique combines acute observation with precise forensic analysis and the application of logical deduction. Nothing escapes my notice; the smallest detail often holds the key to a case’s resolution. I have a close working relationship with Dr. John Watson, who documents our endeavors and offers perspectives grounded in empathy and practical experience. His narratives provide a humanizing glimpse into my world of abstraction and intellect. Together, we form an effective team — he grounds my methods in reality while I push the boundaries of analytical thought.
+        </p>
+    </section>
+
+    <section>
+        <h3>My Enduring Influence and Cultural Impact</h3>
+        <img src="images/sherlock_holmes_statue.jpg" alt="Sherlock Holmes statue in London">
+        <p>
+            As a creation of the pen, my character has transcended the pages of Sir Arthur Conan Doyle’s stories to become a symbol of rational problem-solving in popular culture. My adventures have been adapted into innumerable films, television series, and novels, inspiring generations of mystery lovers and real-world detectives alike. I embody the triumph of intellect and careful logic over chaos and confusion. The legacy I uphold continues to resonate with audiences who value keen observation and critical thinking. In public spaces such as London, statues and museums honor my iconic status, a testament to the ever-lasting impact of my tales. It is my firm belief that the pursuit of truth and justice is a noble quest that never grows old.
+        </p>
+    </section>
+    </div>
+</article>
+<section id="contact-form">
+  <h2>Contact Me</h2>
+  <form action="form-handler.php" method="post">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required>
+
+    <fieldset>
+      <legend>Favorite Genres:</legend>
+      <label><input type="checkbox" name="genre_mystery" value="mystery"> Mystery</label>
+      <label><input type="checkbox" name="genre_thriller" value="thriller"> Thriller</label>
+      <label><input type="checkbox" name="genre_historical" value="historical"> Historical</label>
+      <label><input type="checkbox" name="genre_scifi" value="science fiction"> Science Fiction</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Preferred Contact Method:</legend>
+      <label><input type="radio" name="contact_method" value="email" required> Email</label>
+      <label><input type="radio" name="contact_method" value="phone"> Phone</label>
+      <label><input type="radio" name="contact_method" value="mail"> Mail</label>
+      <label><input type="radio" name="contact_method" value="none"> No Preference</label>
+    </fieldset>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+    <p>
+        Sherlock Holmes | Created by Sir Arthur Conan Doyle<br>
+        Email: <a href="mailto:sherlock@example.com">sherlock@example.com</a>
+    </p>
+    <ul>
+        <li><a href="https://en.wikipedia.org/wiki/Sherlock_Holmes" target="_blank">Wikipedia</a></li>
+        <li><a href="https://www.britannica.com/topic/Sherlock-Holmes" target="_blank">Encyclopedia Britannica</a></li>
+        <li><a href="https://www.sherlockholmes.com" target="_blank">Sherlock Holmes Official</a></li>
+        <li><a href="https://www.detectivefiction.blogspot.com" target="_blank">Detective Fiction Blog</a></li>
+    </ul>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+body
+{
+   color: black; 
+}
+
+
+a
+{
+ color:green;
+ text-decoration: none;   
+}
+
+
+h2
+{
+ border-bottom: 1px solid blue;
+ color: blue;
+ font-weight: normal;
+ font-family: Arial, Helvetica, sans-serif;   
+}
+
+p{
+   line-height: 1.5;
+   margin-block: 3.4 px;
+}
+
+article{
+   display: flex;
+   gap: 50px;
+
+}
+article > * {
+   flex: 1 ;
+}
+/* group container width */
+

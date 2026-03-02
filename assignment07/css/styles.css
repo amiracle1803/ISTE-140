@@ -1,0 +1,81 @@
+body {
+  background-color: #fefbd8;
+}
+
+h1, h2, h3 {
+  color: #CD5C5C;
+}
+
+p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a:hover {
+  color: #00FF00;
+}
+
+/* Layout for HEADER and ASIDE */
+.top-row {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 32px;
+}
+
+.top-row > header, .top-row > aside {
+  flex: 1 1 0%;
+}
+
+/* Layout for main sections */
+.three-sections {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 32px;
+}
+
+.three-sections > section {
+  flex: 1 1 0%;
+  border: 1px solid #ccc;
+  padding: 16px;
+  background: #fff5e1; /* background for clarity */
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ADD MEDIA QUERIES HERE */
+
+/* Tablet and smaller screens: stack .top-row vertically */
+@media (max-width: 768px) {
+  .top-row {
+    flex-direction: column;
+  }
+}
+
+/* Tablet and smaller screens: stack sections in .three-sections vertically */
+@media (max-width: 768px) {
+  .three-sections {
+    flex-direction: column;
+  }
+}
+
+/* Mobile phones: adjust font sizes and padding for better readability */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .top-row, .three-sections {
+    gap: 16px;
+  }
+
+  .top-row > header, .top-row > aside, .three-sections > section {
+    padding: 12px;
+  }
+}
+

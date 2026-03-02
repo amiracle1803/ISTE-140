@@ -1,0 +1,164 @@
+body {
+  background-color: #fefbd8;
+}
+
+h1, h2, h3 {
+  color: #CD5C5C;
+}
+
+p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a:hover {
+  color: #00FF00;
+}
+
+/* Layout for HEADER and ASIDE */
+.top-row {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 32px;
+}
+
+.top-row > header, .top-row > aside {
+  flex: 1 1 0%;
+}
+
+/* Layout for main sections */
+.three-sections {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 32px;
+}
+
+.three-sections > section {
+  flex: 1 1 0%;
+  border: 1px solid #ccc;
+  padding: 16px;
+  background: #fff5e1; /* background for clarity */
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ADD MEDIA QUERIES HERE */
+
+/* Tablet and smaller screens: stack .top-row vertically */
+@media (max-width: 768px) {
+  .top-row {
+    flex-direction: column;
+  }
+}
+
+/* Tablet and smaller screens: stack sections in .three-sections vertically */
+@media (max-width: 768px) {
+  .three-sections {
+    flex-direction: column;
+  }
+}
+
+/* Mobile phones: adjust font sizes and padding for better readability */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .top-row, .three-sections {
+    gap: 16px;
+  }
+
+  .top-row > header, .top-row > aside, .three-sections > section {
+    padding: 12px;
+  }
+}
+
+/* Contact form container */
+#contact-form {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+  background: #fff5e1;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Form labels */
+#contact-form label {
+  display: block;
+  margin-top: 1.2rem;
+  font-weight: bold;
+  color: #CD5C5C;
+}
+
+/* Text inputs, email inputs, textarea */
+#contact-form input[type="text"],
+#contact-form input[type="email"],
+#contact-form textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  margin-top: 0.25rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+/* Fieldsets for checkbox and radio groups */
+#contact-form fieldset {
+  margin-top: 1.5rem;
+  border: none;
+  padding: 0;
+}
+
+/* Legend for fieldset */
+#contact-form legend {
+  font-weight: bold;
+  color: #CD5C5C;
+  margin-bottom: 0.5rem;
+}
+
+/* Inline checkbox and radio label */
+#contact-form input[type="checkbox"],
+#contact-form input[type="radio"] {
+  margin-right: 0.5rem;
+}
+
+/* Submit button */
+#contact-form button {
+  background-color: #CD5C5C;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.6rem;
+  font-size: 1.1rem;
+  margin-top: 2rem;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Button hover and focus */
+#contact-form button:hover,
+#contact-form button:focus {
+  background-color: #a04747;
+  outline: none;
+}
+
+/* Responsive improvements */
+@media (max-width: 480px) {
+  #contact-form {
+    padding: 1rem;
+  }
+  #contact-form button {
+    width: 100%;
+    font-size: 1.2rem;
+  }
+}
